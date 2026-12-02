@@ -14,6 +14,16 @@ El desarrollo se basa en **OntoPortal** (plataforma de código abierto para onto
 
 ---
 
+## Buscar términos con la API
+
+Para buscar una palabra en los vocabularios OntoLex del metabuscador, usa
+`GET /search?q=agua&resource_type=form`. El parámetro `resource_type=form`
+selecciona la búsqueda por forma escrita en todos los vocabularios. Si lo
+omites, la API busca clases. Para limitar la consulta a un solo diccionario,
+usa su acrónimo, por ejemplo `GET /ontologies/DEI_RAING/lexical_entries?q=agua`.
+
+[Buscar «agua» en el metabuscador](https://portal.proyectoteresia.org/metabuscador/api/search?q=agua&resource_type=form) · [Buscar «agua» en el Diccionario Español de Ingeniería](https://portal.proyectoteresia.org/metabuscador/api/ontologies/DEI_RAING/lexical_entries?q=agua)
+
 ## Arquitectura General del Sistema
 
 El sistema se estructura en cinco capas principales:
